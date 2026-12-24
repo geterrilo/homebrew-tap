@@ -2,28 +2,28 @@
 class ErriloCli < Formula
   desc "Drop-in replacement for Sentry CLI, plus commands Sentry does not have"
   homepage "https://errilo.com"
-  version "1.7.0"
+  version "1.8.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/geterrilo/cli/releases/download/v1.7.0/errilo-cli-darwin-arm64"
-      sha256 "a9faa1cd7696d1af2d14eadcb5e426208126bca0580c5cadbf445c2906549610"
+      url "https://github.com/geterrilo/cli/releases/download/v1.8.0/errilo-cli-darwin-arm64"
+      sha256 "43324a59b6bda88dc1663e1c706da17b9f67b6513904335865cfa3d092c5866f"
     end
     on_intel do
-      url "https://github.com/geterrilo/cli/releases/download/v1.7.0/errilo-cli-darwin-x64"
-      sha256 "0fac9a555712ac0a7d49f5161a7730101f31ca5a0d05f3a249b2a5ffb239b301"
+      url "https://github.com/geterrilo/cli/releases/download/v1.8.0/errilo-cli-darwin-x64"
+      sha256 "66bdcda1233bfd01d6028c9e6b3d0de8e21aa3c9f9c5bd7ebc96585dfbce0ce2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/geterrilo/cli/releases/download/v1.7.0/errilo-cli-linux-arm64"
-      sha256 "facb449c8a93c8a306330862882e57ae14797dd61df5a127cbdbdcc3ab96fa10"
+      url "https://github.com/geterrilo/cli/releases/download/v1.8.0/errilo-cli-linux-arm64"
+      sha256 "9bef41ee59c4541818130f62551feaee0944e6a3ac2d980f4e22d1eed86a54cb"
     end
     on_intel do
-      url "https://github.com/geterrilo/cli/releases/download/v1.7.0/errilo-cli-linux-x64"
-      sha256 "72dd434a872762e6d2b386b1ba1cb67726b1d04aba0894a0433e3cfea1bc9ecd"
+      url "https://github.com/geterrilo/cli/releases/download/v1.8.0/errilo-cli-linux-x64"
+      sha256 "feda3cd6c167a72002a8333af1ecf6d614531e051f01c006fe2228fb2e0ff470"
     end
   end
 
